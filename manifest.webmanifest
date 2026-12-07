@@ -1,0 +1,11 @@
+{
+  "name": "GénieCivil Assistant",
+  "short_name": "gc.terrain",
+  "lang": "fr",
+  "start_url": "./index.php?page=dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f4",
+  "theme_color": "#123c35",
+  "description": "Assistant natif de suivi opérationnel de chantiers."
+}

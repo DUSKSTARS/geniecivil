@@ -1,0 +1,14 @@
+# Désactive l'indexation des dossiers par le serveur web.
+Options -Indexes
+
+# Définit index.php comme page d'accueil de l'hébergement mutualisé.
+DirectoryIndex index.php
+
+# Bloque l'accès direct aux sources, aux données et aux journaux.
+RewriteEngine On
+RewriteRule ^(native|database|storage)/ - [F,L,NC]
+
+# Protège les fichiers de configuration et les sauvegardes éventuelles.
+<FilesMatch "^(\\.env|\\.env\\.example|composer\\.(json|lock)|schema\\.sql|.*\\.sqlite)$">
+    Require all denied
+</FilesMatch>
